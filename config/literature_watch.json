@@ -1,0 +1,69 @@
+{
+  "description": "The literature watch (scripts/74_literature_watch.py, inputs/curation/README.md). For each mark: the PubMed query (its clauses are joined with OR), the release site table it maps genes to, the genes of its enzymes and readers (a name, or a regular expression when it starts with ^), the wording that counts as methylation wording in a title or abstract, and its output files. histone_genes and histone_families are regular expressions on primary gene names; histone_families map the histone mutation notation (H3K27M, H4R3A) to the entries it may name, whose positions are given without the initiator methionine.",
+  "reference": {
+    "entries": "inputs/reference/uniprot_human_reviewed_2026_03_entries.tsv",
+    "symbol_entrez": "inputs/disease/orghsegdb_3.22.0_symbol_entrez.tsv"
+  },
+  "releases": "releases",
+  "histone_genes": "^(H1-\\d+|H2A[A-Z]*\\d*|H2B[A-Z]*\\d*L?|H3C\\d+|H3-\\d+[AB]?|H3Y\\d|H4C\\d+|H4-16)$",
+  "histone_families": {
+    "H1": "^H1-\\d+$",
+    "H2A": "^(H2AC\\d+|H2AX|H2AZ\\d|H2AJ)$",
+    "H2B": "^H2BC\\d+L?$",
+    "H3": "^(H3C\\d+|H3-3[AB])$",
+    "H4": "^H4C\\d+$"
+  },
+  "marks": {
+    "methylarginine": {
+      "residue": "R",
+      "site_table": "human_methylarginine_sites_{version}.tsv",
+      "query": [
+        "\"arginine methylation\"[tiab]",
+        "methylarginine[tiab] OR methylarginines[tiab] OR monomethylarginine[tiab] OR dimethylarginine[tiab] OR \"asymmetric dimethylarginine\"[tiab] OR \"symmetric dimethylarginine\"[tiab] OR \"omega-N-methylarginine\"[tiab]",
+        "\"methylated arginine\"[tiab] OR \"methylated arginines\"[tiab]",
+        "\"arginine methyltransferase\"[tiab] OR \"arginine methyltransferases\"[tiab]",
+        "\"Protein-Arginine N-Methyltransferases\"[MeSH]",
+        "PRMT1[tiab] OR PRMT2[tiab] OR PRMT3[tiab] OR PRMT4[tiab] OR PRMT5[tiab] OR PRMT6[tiab] OR PRMT7[tiab] OR PRMT8[tiab] OR PRMT9[tiab] OR CARM1[tiab]",
+        "TDRD3[tiab] OR SPF30[tiab] OR SMNDC1[tiab]",
+        "SMN1[tiab] AND (methyl*[tiab] OR Tudor[tiab])",
+        "\"Tudor domain\"[tiab] AND methyl*[tiab]"
+      ],
+      "enzymes_and_readers": ["PRMT1", "PRMT2", "PRMT3", "CARM1", "PRMT5", "PRMT6", "PRMT7", "PRMT8", "PRMT9", "TDRD3", "SMN1", "SMN2", "SMNDC1"],
+      "methyl_wording": "methyl",
+      "adma": {
+        "wording": "\\bADMA\\b|\\bSDMA\\b|dimethylarginine",
+        "other_genes": ["DDAH1", "DDAH2", "NOS1", "NOS2", "NOS3", "AGXT2"]
+      },
+      "curated_table": "inputs/curation/functional_experiments.tsv",
+      "candidates": "inputs/curation/literature_candidates_methylarginine.tsv",
+      "seen": "inputs/curation/literature_seen_methylarginine.tsv"
+    },
+    "methyllysine": {
+      "residue": "K",
+      "site_table": "human_methyllysine_sites_{version}.tsv",
+      "query": [
+        "\"lysine methylation\"[tiab]",
+        "methyllysine[tiab] OR methyllysines[tiab] OR monomethyllysine[tiab] OR dimethyllysine[tiab] OR trimethyllysine[tiab] OR \"methyl-lysine\"[tiab] OR \"methylated lysine\"[tiab] OR \"methylated lysines\"[tiab]",
+        "\"lysine methyltransferase\"[tiab] OR \"lysine methyltransferases\"[tiab] OR \"lysine demethylase\"[tiab] OR \"lysine demethylases\"[tiab]",
+        "\"Histone-Lysine N-Methyltransferase\"[MeSH] OR \"Histone Demethylases\"[MeSH]",
+        "\"SET domain\"[tiab] AND methyl*[tiab]",
+        "\"seven-beta-strand\"[tiab] AND lysine[tiab]",
+        "METTL10[tiab] OR METTL12[tiab] OR METTL18[tiab] OR METTL20[tiab] OR METTL21A[tiab] OR METTL21B[tiab] OR METTL21C[tiab] OR METTL21D[tiab] OR METTL22[tiab] OR METTL23[tiab] OR EEF1AKMT1[tiab] OR EEF1AKMT2[tiab] OR EEF1AKMT3[tiab] OR EEF1AKMT4[tiab] OR EEF1AKNMT[tiab] OR EEF2KMT[tiab] OR CAMKMT[tiab] OR ETFBKMT[tiab] OR VCPKMT[tiab] OR CSKMT[tiab] OR ATPSCKMT[tiab] OR ANTKMT[tiab] OR FAM86A[tiab] OR FAM173A[tiab] OR FAM173B[tiab]",
+        "KDM1A[tiab] OR KDM1B[tiab] OR LSD1[tiab] OR LSD2[tiab] OR KDM2A[tiab] OR KDM2B[tiab] OR KDM3A[tiab] OR KDM3B[tiab] OR KDM4A[tiab] OR KDM4B[tiab] OR KDM4C[tiab] OR KDM4D[tiab] OR KDM4E[tiab] OR KDM5A[tiab] OR KDM5B[tiab] OR KDM5C[tiab] OR KDM5D[tiab] OR KDM6A[tiab] OR KDM6B[tiab] OR KDM7A[tiab] OR KDM8[tiab]",
+        "(chromodomain[tiab] OR \"chromo domain\"[tiab] OR \"Tudor domain\"[tiab] OR PWWP[tiab] OR \"MBT domain\"[tiab] OR \"malignant brain tumor domain\"[tiab] OR \"PHD finger\"[tiab]) AND methyl*[tiab]"
+      ],
+      "enzymes_and_readers": [
+        "^KMT\\d", "^SETD", "^SUV39H", "^EHMT\\d", "^EZH\\d", "^NSD\\d", "^SMYD\\d", "^PRDM\\d+", "ASH1L", "DOT1L", "SETMAR", "MECOM",
+        "^METTL(10|12|18|20|21[A-D]|22|23)$", "^EEF1AKMT\\d", "EEF1AKNMT", "EEF2KMT", "CAMKMT", "ETFBKMT", "VCPKMT", "CSKMT", "ATPSCKMT", "ANTKMT",
+        "^KDM\\d", "^JMJD\\d", "PHF2", "PHF8", "^RIOX\\d", "UTY",
+        "^CBX\\d", "^CDY", "^CHD\\d", "MPHOSPH8", "TP53BP1", "UHRF1", "UHRF2", "SGF29", "^SPIN\\d", "^L3MBTL\\d", "SCML2", "MBTD1", "^SFMBT\\d",
+        "^ING\\d", "BPTF", "TAF3", "^PHF\\d+", "ZMYND11", "BRPF1", "BRPF3", "^DNMT3[AB]$", "PSIP1", "HDGF", "^HDGFL\\d", "MSH6", "MSL3", "EED", "ATRX"
+      ],
+      "methyl_wording": "methyl|\\bK\\d+me",
+      "adma": null,
+      "curated_table": null,
+      "candidates": "inputs/curation/literature_candidates_methyllysine.tsv",
+      "seen": "inputs/curation/literature_seen_methyllysine.tsv"
+    }
+  }
+}

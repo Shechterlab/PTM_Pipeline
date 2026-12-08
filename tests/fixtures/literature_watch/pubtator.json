@@ -1,0 +1,2394 @@
+{
+ "PubTator3": [
+  {
+   "_id": "41730877|PMC13040009",
+   "id": "13040009",
+   "infons": {},
+   "pmid": 41730877,
+   "pmcid": "PMC13040009",
+   "date": "2026-02-23T00:00:00Z",
+   "journal": "Nat Commun",
+   "passages": [
+    {
+     "infons": {
+      "name_3": "surname:Das;given-names:Benu Brata",
+      "name_2": "surname:Chowdhury;given-names:Banhi",
+      "name_1": "surname:Das;given-names:Sayan",
+      "name_0": "surname:Bhattacharjee;given-names:Sangheeta",
+      "year": "2026",
+      "article-id_pmc": "13040009",
+      "article-id_publisher-id": "69676",
+      "article-id_doi": "10.1038/s41467-026-69676-7",
+      "title": "Subject terms",
+      "type": "front",
+      "elocation-id": "3078",
+      "volume": "17",
+      "license": "Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by-nc-nd/4.0/.",
+      "section_type": "TITLE",
+      "kwd": "DNA damage and repair Methylation",
+      "article-id_pmid": "41730877"
+     },
+     "offset": 0,
+     "text": "PRMT5 in mitochondria regulates mtDNA stability through TFAM arginine methylation",
+     "annotations": [
+      {
+       "id": "0",
+       "infons": {
+        "identifier": "10419",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         10419
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 10419,
+        "biotype": "gene",
+        "name": "PRMT5",
+        "accession": "@GENE_PRMT5"
+       },
+       "text": "PRMT5",
+       "locations": [
+        {
+         "offset": 0,
+         "length": 5
+        }
+       ]
+      },
+      {
+       "id": "1",
+       "infons": {
+        "identifier": "7019",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         7019
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 7019,
+        "biotype": "gene",
+        "name": "TFAM",
+        "accession": "@GENE_TFAM"
+       },
+       "text": "TFAM",
+       "locations": [
+        {
+         "offset": 56,
+         "length": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "infons": {
+      "section_type": "ABSTRACT",
+      "type": "abstract"
+     },
+     "offset": 82,
+     "text": "Protein arginine methyltransferase 5 (PRMT5) catalyzes arginine methylation and regulates cellular functions such as proliferation, RNA splicing, and nuclear DNA damage response. This study uncovers that a fraction of nuclear-encoded PRMT5 localizes to the mitochondria, which is critical for maintaining mitochondrial DNA (mtDNA) homeostasis. PRMT5 knockout (PRMT5-/-) cells had reduced nucleoid counts, diminished mtDNA copy numbers, disrupted the balance of the mitochondrial fission-fusion cycle, impaired mitochondrial plasticity, and nucleoid trafficking. PRMT5-/- cells are hypersensitive to mtDNA-damaging agents, exhibit reduced mitochondrial transcripts, oxidative phosphorylation, and respiratory capacity that triggers cell death. We identify TFAM as a previously unrecognized interacting partner of PRMT5, which catalyzes symmetric dimethylation of TFAM at R82 residue, which is crucial for mtDNA binding and protection. Defective R82-methylation destabilizes TFAM, which is then degraded by LonP1. Together, we establish that PRMT5 is a mitochondrial enzyme and a key regulator of TFAM in mtDNA maintenance.",
+     "annotations": [
+      {
+       "id": "2",
+       "infons": {
+        "identifier": "10419",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         10419
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 10419,
+        "biotype": "gene",
+        "name": "PRMT5",
+        "accession": "@GENE_PRMT5"
+       },
+       "text": "Protein arginine methyltransferase 5",
+       "locations": [
+        {
+         "offset": 82,
+         "length": 36
+        }
+       ]
+      },
+      {
+       "id": "3",
+       "infons": {
+        "identifier": "10419",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         10419
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 10419,
+        "biotype": "gene",
+        "name": "PRMT5",
+        "accession": "@GENE_PRMT5"
+       },
+       "text": "PRMT5",
+       "locations": [
+        {
+         "offset": 120,
+         "length": 5
+        }
+       ]
+      },
+      {
+       "id": "4",
+       "infons": {
+        "identifier": "10419",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         10419
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 10419,
+        "biotype": "gene",
+        "name": "PRMT5",
+        "accession": "@GENE_PRMT5"
+       },
+       "text": "PRMT5",
+       "locations": [
+        {
+         "offset": 316,
+         "length": 5
+        }
+       ]
+      },
+      {
+       "id": "5",
+       "infons": {
+        "identifier": "10419",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         10419
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 10419,
+        "biotype": "gene",
+        "name": "PRMT5",
+        "accession": "@GENE_PRMT5"
+       },
+       "text": "PRMT5",
+       "locations": [
+        {
+         "offset": 426,
+         "length": 5
+        }
+       ]
+      },
+      {
+       "id": "6",
+       "infons": {
+        "identifier": "10419",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         10419
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 10419,
+        "biotype": "gene",
+        "name": "PRMT5",
+        "accession": "@GENE_PRMT5"
+       },
+       "text": "PRMT5",
+       "locations": [
+        {
+         "offset": 442,
+         "length": 5
+        }
+       ]
+      },
+      {
+       "id": "7",
+       "infons": {
+        "identifier": "10419",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         10419
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 10419,
+        "biotype": "gene",
+        "name": "PRMT5",
+        "accession": "@GENE_PRMT5"
+       },
+       "text": "PRMT5",
+       "locations": [
+        {
+         "offset": 644,
+         "length": 5
+        }
+       ]
+      },
+      {
+       "id": "8",
+       "infons": {
+        "identifier": "7019",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         7019
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 7019,
+        "biotype": "gene",
+        "name": "TFAM",
+        "accession": "@GENE_TFAM"
+       },
+       "text": "TFAM",
+       "locations": [
+        {
+         "offset": 837,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "9",
+       "infons": {
+        "identifier": "10419",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         10419
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 10419,
+        "biotype": "gene",
+        "name": "PRMT5",
+        "accession": "@GENE_PRMT5"
+       },
+       "text": "PRMT5",
+       "locations": [
+        {
+         "offset": 894,
+         "length": 5
+        }
+       ]
+      },
+      {
+       "id": "10",
+       "infons": {
+        "identifier": "7019",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         7019
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 7019,
+        "biotype": "gene",
+        "name": "TFAM",
+        "accession": "@GENE_TFAM"
+       },
+       "text": "TFAM",
+       "locations": [
+        {
+         "offset": 944,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "11",
+       "infons": {
+        "identifier": "7019",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         7019
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 7019,
+        "biotype": "gene",
+        "name": "TFAM",
+        "accession": "@GENE_TFAM"
+       },
+       "text": "TFAM",
+       "locations": [
+        {
+         "offset": 1055,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "12",
+       "infons": {
+        "identifier": "9361",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         9361
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 9361,
+        "biotype": "gene",
+        "name": "LONP1",
+        "accession": "@GENE_LONP1"
+       },
+       "text": "LonP1",
+       "locations": [
+        {
+         "offset": 1087,
+         "length": 5
+        }
+       ]
+      },
+      {
+       "id": "13",
+       "infons": {
+        "identifier": "10419",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         10419
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 10419,
+        "biotype": "gene",
+        "name": "PRMT5",
+        "accession": "@GENE_PRMT5"
+       },
+       "text": "PRMT5",
+       "locations": [
+        {
+         "offset": 1122,
+         "length": 5
+        }
+       ]
+      },
+      {
+       "id": "14",
+       "infons": {
+        "identifier": "7019",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         7019
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 7019,
+        "biotype": "gene",
+        "name": "TFAM",
+        "accession": "@GENE_TFAM"
+       },
+       "text": "TFAM",
+       "locations": [
+        {
+         "offset": 1177,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "15",
+       "infons": {
+        "identifier": "tmVar:p|Allele|R|82;VariantGroup:1;CorrespondingGene:7019;CorrespondingSpecies:9606",
+        "type": "Variant",
+        "valid": true,
+        "subtype": "ProteinMutation",
+        "database": "litvar",
+        "gene_ids": [
+         7019
+        ],
+        "gene_id": 7019,
+        "species_ids": [
+         9606
+        ],
+        "species_id": 9606,
+        "rsids": [],
+        "normalized": [
+         "#7019#",
+         "#7019#"
+        ],
+        "normalized_id": "#7019#",
+        "biotype": "variant",
+        "name": "#7019#",
+        "accession": null
+       },
+       "text": "R82",
+       "locations": [
+        {
+         "offset": 1026,
+         "length": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "infons": {
+      "section_type": "RESULTS",
+      "type": "paragraph"
+     },
+     "offset": 36234,
+     "text": "Prompted by the MS findings, we immunoprecipitated ectopic Clover-TFAM with an anti-GFP antibody from HEK293 cells, and probed with antibodies that recognize symmetrically dimethylated arginine residues (anti-SDMA). Fig. 4I shows that Clover-TFAMWT reacts with the SDMA-specific antibody and recognizes bands (*band indicated the precursor form of TFAM) with a similar molecular weight as that of Clover-TFAM, suggesting the possibility of TFAM arginine methylation. To validate R82 as an arginine methylation site on TFAM, we immunoprecipitated the ectopically expressed methylation mutant Clover-TFAMR82K from HEK293 cells, probed with an SDMA-specific antibody. Fig. 4I shows a marked reduction (~80-90%) in the methylation signal in R82K mutant TFAM, confirming that R82 is the primary site of TFAM methylation in cells.",
+     "annotations": [
+      {
+       "id": "505",
+       "infons": {
+        "identifier": "7019",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         7019
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 7019,
+        "biotype": "gene",
+        "name": "TFAM",
+        "accession": "@GENE_TFAM"
+       },
+       "text": "TFAM",
+       "locations": [
+        {
+         "offset": 36300,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "506",
+       "infons": {
+        "identifier": "7019",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         7019
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 7019,
+        "biotype": "gene",
+        "name": "TFAM",
+        "accession": "@GENE_TFAM"
+       },
+       "text": "TFAM",
+       "locations": [
+        {
+         "offset": 36752,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "507",
+       "infons": {
+        "identifier": "7019",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         7019
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 7019,
+        "biotype": "gene",
+        "name": "TFAM",
+        "accession": "@GENE_TFAM"
+       },
+       "text": "TFAM",
+       "locations": [
+        {
+         "offset": 36983,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "508",
+       "infons": {
+        "identifier": "7019",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         7019
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 7019,
+        "biotype": "gene",
+        "name": "TFAM",
+        "accession": "@GENE_TFAM"
+       },
+       "text": "TFAM",
+       "locations": [
+        {
+         "offset": 37032,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "509",
+       "infons": {
+        "identifier": "7019",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         7019
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 7019,
+        "biotype": "gene",
+        "name": "TFAM",
+        "accession": "@GENE_TFAM"
+       },
+       "text": "TFAM",
+       "locations": [
+        {
+         "offset": 36674,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "510",
+       "infons": {
+        "identifier": "7019",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         7019
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 7019,
+        "biotype": "gene",
+        "name": "TFAM",
+        "accession": "@GENE_TFAM"
+       },
+       "text": "TFAM",
+       "locations": [
+        {
+         "offset": 36638,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "511",
+       "infons": {
+        "identifier": "7019",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         7019
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 7019,
+        "biotype": "gene",
+        "name": "TFAM",
+        "accession": "@GENE_TFAM"
+       },
+       "text": "TFAM",
+       "locations": [
+        {
+         "offset": 36582,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "512",
+       "infons": {
+        "identifier": "MESH:D001120",
+        "type": "Chemical",
+        "valid": true,
+        "normalized": [
+         "D001120"
+        ],
+        "database": "ncbi_mesh",
+        "normalized_id": "D001120",
+        "biotype": "chemical",
+        "name": "Arginine",
+        "accession": "@CHEMICAL_Arginine"
+       },
+       "text": "arginine",
+       "locations": [
+        {
+         "offset": 36419,
+         "length": 8
+        }
+       ]
+      },
+      {
+       "id": "513",
+       "infons": {
+        "identifier": "-",
+        "type": "Chemical",
+        "valid": false,
+        "normalized_id": null,
+        "biotype": "chemical"
+       },
+       "text": "SDMA",
+       "locations": [
+        {
+         "offset": 36443,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "514",
+       "infons": {
+        "identifier": "-",
+        "type": "Chemical",
+        "valid": false,
+        "normalized_id": null,
+        "biotype": "chemical"
+       },
+       "text": "TFAMWT",
+       "locations": [
+        {
+         "offset": 36476,
+         "length": 6
+        }
+       ]
+      },
+      {
+       "id": "515",
+       "infons": {
+        "identifier": "-",
+        "type": "Chemical",
+        "valid": false,
+        "normalized_id": null,
+        "biotype": "chemical"
+       },
+       "text": "SDMA",
+       "locations": [
+        {
+         "offset": 36499,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "519",
+       "infons": {
+        "identifier": "MESH:D001120",
+        "type": "Chemical",
+        "valid": true,
+        "normalized": [
+         "D001120"
+        ],
+        "database": "ncbi_mesh",
+        "normalized_id": "D001120",
+        "biotype": "chemical",
+        "name": "Arginine",
+        "accession": "@CHEMICAL_Arginine"
+       },
+       "text": "arginine",
+       "locations": [
+        {
+         "offset": 36679,
+         "length": 8
+        }
+       ]
+      },
+      {
+       "id": "520",
+       "infons": {
+        "identifier": "MESH:D001120",
+        "type": "Chemical",
+        "valid": true,
+        "normalized": [
+         "D001120"
+        ],
+        "database": "ncbi_mesh",
+        "normalized_id": "D001120",
+        "biotype": "chemical",
+        "name": "Arginine",
+        "accession": "@CHEMICAL_Arginine"
+       },
+       "text": "arginine",
+       "locations": [
+        {
+         "offset": 36723,
+         "length": 8
+        }
+       ]
+      },
+      {
+       "id": "521",
+       "infons": {
+        "identifier": "-",
+        "type": "Chemical",
+        "valid": false,
+        "normalized_id": null,
+        "biotype": "chemical"
+       },
+       "text": "SDMA",
+       "locations": [
+        {
+         "offset": 36875,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "522",
+       "infons": {
+        "identifier": "CVCL:0045",
+        "type": "CellLine",
+        "valid": true,
+        "normalized": [
+         "0045"
+        ],
+        "database": "cvcl",
+        "normalized_id": "0045",
+        "biotype": "cellline",
+        "name": "0045",
+        "accession": null
+       },
+       "text": "HEK293",
+       "locations": [
+        {
+         "offset": 36336,
+         "length": 6
+        }
+       ]
+      },
+      {
+       "id": "523",
+       "infons": {
+        "identifier": "CVCL:0045",
+        "type": "CellLine",
+        "valid": true,
+        "normalized": [
+         "0045"
+        ],
+        "database": "cvcl",
+        "normalized_id": "0045",
+        "biotype": "cellline",
+        "name": "0045",
+        "accession": null
+       },
+       "text": "HEK293",
+       "locations": [
+        {
+         "offset": 36846,
+         "length": 6
+        }
+       ]
+      },
+      {
+       "id": "524",
+       "infons": {
+        "identifier": "tmVar:p|SUB|R|82|K;HGVS:p.R82K;VariantGroup:1;CorrespondingGene:7019;CorrespondingSpecies:9606",
+        "type": "Variant",
+        "valid": true,
+        "subtype": "ProteinMutation",
+        "database": "litvar",
+        "hgvs": "p.R82K",
+        "gene_ids": [
+         7019
+        ],
+        "gene_id": 7019,
+        "species_ids": [
+         9606
+        ],
+        "species_id": 9606,
+        "rsids": [],
+        "normalized": [
+         "#7019#p.R82K",
+         "#7019#"
+        ],
+        "normalized_id": "#7019#p.R82K",
+        "biotype": "variant",
+        "name": "p.R82K",
+        "accession": "@VARIANT_p.R82K_TFAM_human"
+       },
+       "text": "R82K",
+       "locations": [
+        {
+         "offset": 36971,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "525",
+       "infons": {
+        "identifier": "tmVar:p|Allele|R|82;VariantGroup:1;CorrespondingGene:7019;CorrespondingSpecies:9606",
+        "type": "Variant",
+        "valid": true,
+        "subtype": "ProteinMutation",
+        "database": "litvar",
+        "gene_ids": [
+         7019
+        ],
+        "gene_id": 7019,
+        "species_ids": [
+         9606
+        ],
+        "species_id": 9606,
+        "rsids": [],
+        "normalized": [
+         "#7019#",
+         "#7019#"
+        ],
+        "normalized_id": "#7019#",
+        "biotype": "variant",
+        "name": "#7019#",
+        "accession": null
+       },
+       "text": "R82",
+       "locations": [
+        {
+         "offset": 37005,
+         "length": 3
+        }
+       ]
+      },
+      {
+       "id": "526",
+       "infons": {
+        "identifier": "tmVar:p|Allele|R|82;VariantGroup:1;CorrespondingGene:7019;CorrespondingSpecies:9606",
+        "type": "Variant",
+        "valid": true,
+        "subtype": "ProteinMutation",
+        "database": "litvar",
+        "gene_ids": [
+         7019
+        ],
+        "gene_id": 7019,
+        "species_ids": [
+         9606
+        ],
+        "species_id": 9606,
+        "rsids": [],
+        "normalized": [
+         "#7019#",
+         "#7019#"
+        ],
+        "normalized_id": "#7019#",
+        "biotype": "variant",
+        "name": "#7019#",
+        "accession": null
+       },
+       "text": "R82",
+       "locations": [
+        {
+         "offset": 36836,
+         "length": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "infons": {
+      "section_type": "REF",
+      "type": "title"
+     },
+     "offset": 98661,
+     "text": "References",
+     "annotations": []
+    }
+   ]
+  },
+  {
+   "_id": "33130928|None",
+   "id": "33130928",
+   "infons": {},
+   "pmid": 33130928,
+   "pmcid": null,
+   "date": "2021-01-01T00:00:00Z",
+   "journal": "Brain Tumor Pathol",
+   "passages": [
+    {
+     "infons": {
+      "journal": "Brain Tumor Pathol. 2021 Jan;38(1):30-40. doi: 10.1007/s10014-020-00385-9. Epub ",
+      "year": "2021",
+      "type": "title",
+      "authors": "Nambirajan A, Sharma A, Rajeshwari M, Boorgula MT, Doddamani R, Garg A, Suri V, Sarkar C, Sharma MC"
+     },
+     "offset": 0,
+     "text": "EZH2 inhibitory protein (EZHIP/Cxorf67) expression correlates strongly with H3K27me3 loss in posterior fossa ependymomas and is mutually exclusive with H3K27M mutations.",
+     "annotations": [
+      {
+       "id": "3",
+       "infons": {
+        "identifier": "2146",
+        "type": "Gene",
+        "ncbi_homologene": "37926",
+        "valid": true,
+        "normalized": [
+         2146
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 2146,
+        "biotype": "gene",
+        "name": "EZH2",
+        "accession": "@GENE_EZH2"
+       },
+       "text": "EZH2",
+       "locations": [
+        {
+         "offset": 0,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "4",
+       "infons": {
+        "identifier": "340602",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         340602
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 340602,
+        "biotype": "gene",
+        "name": "EZHIP",
+        "accession": "@GENE_EZHIP"
+       },
+       "text": "Cxorf67",
+       "locations": [
+        {
+         "offset": 31,
+         "length": 7
+        }
+       ]
+      },
+      {
+       "id": "5",
+       "infons": {
+        "identifier": "MESH:D015192",
+        "type": "Disease",
+        "valid": true,
+        "normalized": [
+         "D015192"
+        ],
+        "database": "ncbi_mesh",
+        "normalized_id": "D015192",
+        "biotype": "disease",
+        "name": "Infratentorial Neoplasms",
+        "accession": "@DISEASE_Infratentorial_Neoplasms"
+       },
+       "text": "posterior fossa ependymomas",
+       "locations": [
+        {
+         "offset": 93,
+         "length": 27
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "infons": {
+      "type": "abstract"
+     },
+     "offset": 170,
+     "text": "The PFA molecular subgroup of posterior fossa ependymomas (PF-EPNs) shows poor outcome. H3K27me3 (me3) loss by immunohistochemistry (IHC) is a surrogate marker for PFA wherein its loss is attributed to overexpression of Cxorf67/EZH2 inhibitory protein (EZHIP), C17orf96, and ATRX loss. We aimed to subgroup PF-EPNs using me3 IHC and study correlations of the molecular subgroups with other histone related proteins, 1q gain, Tenascin C and outcome. IHC for me3, acetyl-H3K27, H3K27M, ATRX, EZH2, EZHIP, C17orf96, Tenascin-C, and fluorescence in-situ hybridisation for chromosome 1q25 locus were performed on an ambispective PF-EPN cohort (2003-2019). H3K27M-mutant gliomas were included for comparison. Among 69 patients, PFA (me3 loss) constituted 64%. EZHIP overexpression and 1q gain were exclusive to PFA seen in 72% and 19%, respectively. Tenascin C was more frequently positive in PFA (p = 0.02). H3K27M expression and ATRX loss were noted in one case of PFA-EPN each. All H3K27M-mutant gliomas (n = 8) and PFA-EPN (n = 1) were EZHIP negative. C17orf96 and acetyl-H3K27 expression did not correlate with me3 loss. H3K27me3 is a robust surrogate for PF-EPN molecular subgrouping. EZHIP overexpression was exclusive to PFA EPNs and was characteristically absent in midline gliomas and the rare PFA harbouring H3K27M mutations representing mutually exclusive pathways leading to me3 loss.",
+     "annotations": [
+      {
+       "id": "44",
+       "infons": {
+        "type": "Disease",
+        "valid": false,
+        "normalized_id": null,
+        "biotype": "disease"
+       },
+       "text": "PFA",
+       "locations": [
+        {
+         "offset": 174,
+         "length": 3
+        }
+       ]
+      },
+      {
+       "id": "45",
+       "infons": {
+        "identifier": "MESH:D015192",
+        "type": "Disease",
+        "valid": true,
+        "normalized": [
+         "D015192"
+        ],
+        "database": "ncbi_mesh",
+        "normalized_id": "D015192",
+        "biotype": "disease",
+        "name": "Infratentorial Neoplasms",
+        "accession": "@DISEASE_Infratentorial_Neoplasms"
+       },
+       "text": "posterior fossa ependymomas",
+       "locations": [
+        {
+         "offset": 200,
+         "length": 27
+        }
+       ]
+      },
+      {
+       "id": "46",
+       "infons": {
+        "identifier": "MESH:D015192",
+        "type": "Disease",
+        "valid": true,
+        "normalized": [
+         "D015192"
+        ],
+        "database": "ncbi_mesh",
+        "normalized_id": "D015192",
+        "biotype": "disease",
+        "name": "Infratentorial Neoplasms",
+        "accession": "@DISEASE_Infratentorial_Neoplasms"
+       },
+       "text": "PF-EPNs",
+       "locations": [
+        {
+         "offset": 229,
+         "length": 7
+        }
+       ]
+      },
+      {
+       "id": "47",
+       "infons": {
+        "identifier": "10873",
+        "type": "Gene",
+        "ncbi_homologene": "100773",
+        "valid": true,
+        "normalized": [
+         10873
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 10873,
+        "biotype": "gene",
+        "name": "ME3",
+        "accession": "@GENE_ME3"
+       },
+       "text": "me3",
+       "locations": [
+        {
+         "offset": 268,
+         "length": 3
+        }
+       ]
+      },
+      {
+       "id": "48",
+       "infons": {
+        "type": "Disease",
+        "valid": false,
+        "normalized_id": null,
+        "biotype": "disease"
+       },
+       "text": "PFA",
+       "locations": [
+        {
+         "offset": 334,
+         "length": 3
+        }
+       ]
+      },
+      {
+       "id": "49",
+       "infons": {
+        "identifier": "340602",
+        "type": "Gene",
+        "valid": true,
+        "normalized": [
+         340602
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 340602,
+        "biotype": "gene",
+        "name": "EZHIP",
+        "accession": "@GENE_EZHIP"
+       },
+       "text": "Cxorf67",
+       "locations": [
+        {
+         "offset": 390,
+         "length": 7
+        }
+       ]
+      },
+      {
+       "id": "50",
+       "infons": {
+        "identifier": "2146",
+        "type": "Gene",
+        "ncbi_homologene": "37926",
+        "valid": true,
+        "normalized": [
+         2146
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 2146,
+        "biotype": "gene",
+        "name": "EZH2",
+        "accession": "@GENE_EZH2"
+       },
+       "text": "EZH2",
+       "locations": [
+        {
+         "offset": 398,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "51",
+       "infons": {
+        "identifier": "100170841",
+        "type": "Gene",
+        "ncbi_homologene": "82351",
+        "valid": true,
+        "normalized": [
+         100170841
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 100170841,
+        "biotype": "gene",
+        "name": "EPOP",
+        "accession": "@GENE_EPOP"
+       },
+       "text": "C17orf96",
+       "locations": [
+        {
+         "offset": 431,
+         "length": 8
+        }
+       ]
+      },
+      {
+       "id": "52",
+       "infons": {
+        "identifier": "546",
+        "type": "Gene",
+        "ncbi_homologene": "416",
+        "valid": true,
+        "normalized": [
+         546
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 546,
+        "biotype": "gene",
+        "name": "ATRX",
+        "accession": "@GENE_ATRX"
+       },
+       "text": "ATRX",
+       "locations": [
+        {
+         "offset": 445,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "53",
+       "infons": {
+        "identifier": "MESH:D015192",
+        "type": "Disease",
+        "valid": true,
+        "normalized": [
+         "D015192"
+        ],
+        "database": "ncbi_mesh",
+        "normalized_id": "D015192",
+        "biotype": "disease",
+        "name": "Infratentorial Neoplasms",
+        "accession": "@DISEASE_Infratentorial_Neoplasms"
+       },
+       "text": "PF-EPNs",
+       "locations": [
+        {
+         "offset": 477,
+         "length": 7
+        }
+       ]
+      },
+      {
+       "id": "54",
+       "infons": {
+        "identifier": "10873",
+        "type": "Gene",
+        "ncbi_homologene": "100773",
+        "valid": true,
+        "normalized": [
+         10873
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 10873,
+        "biotype": "gene",
+        "name": "ME3",
+        "accession": "@GENE_ME3"
+       },
+       "text": "me3",
+       "locations": [
+        {
+         "offset": 491,
+         "length": 3
+        }
+       ]
+      },
+      {
+       "id": "55",
+       "infons": {
+        "identifier": "3371",
+        "type": "Gene",
+        "ncbi_homologene": "55636",
+        "valid": true,
+        "normalized": [
+         3371
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 3371,
+        "biotype": "gene",
+        "name": "TNC",
+        "accession": "@GENE_TNC"
+       },
+       "text": "Tenascin C",
+       "locations": [
+        {
+         "offset": 595,
+         "length": 10
+        }
+       ]
+      },
+      {
+       "id": "56",
+       "infons": {
+        "identifier": "10873",
+        "type": "Gene",
+        "ncbi_homologene": "100773",
+        "valid": true,
+        "normalized": [
+         10873
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 10873,
+        "biotype": "gene",
+        "name": "ME3",
+        "accession": "@GENE_ME3"
+       },
+       "text": "me3",
+       "locations": [
+        {
+         "offset": 627,
+         "length": 3
+        }
+       ]
+      },
+      {
+       "id": "57",
+       "infons": {
+        "identifier": "546",
+        "type": "Gene",
+        "ncbi_homologene": "416",
+        "valid": true,
+        "normalized": [
+         546
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 546,
+        "biotype": "gene",
+        "name": "ATRX",
+        "accession": "@GENE_ATRX"
+       },
+       "text": "ATRX",
+       "locations": [
+        {
+         "offset": 654,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "58",
+       "infons": {
+        "identifier": "2146",
+        "type": "Gene",
+        "ncbi_homologene": "37926",
+        "valid": true,
+        "normalized": [
+         2146
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 2146,
+        "biotype": "gene",
+        "name": "EZH2",
+        "accession": "@GENE_EZH2"
+       },
+       "text": "EZH2",
+       "locations": [
+        {
+         "offset": 660,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "59",
+       "infons": {
+        "identifier": "100170841",
+        "type": "Gene",
+        "ncbi_homologene": "82351",
+        "valid": true,
+        "normalized": [
+         100170841
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 100170841,
+        "biotype": "gene",
+        "name": "EPOP",
+        "accession": "@GENE_EPOP"
+       },
+       "text": "C17orf96",
+       "locations": [
+        {
+         "offset": 673,
+         "length": 8
+        }
+       ]
+      },
+      {
+       "id": "60",
+       "infons": {
+        "identifier": "3371",
+        "type": "Gene",
+        "ncbi_homologene": "55636",
+        "valid": true,
+        "normalized": [
+         3371
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 3371,
+        "biotype": "gene",
+        "name": "TNC",
+        "accession": "@GENE_TNC"
+       },
+       "text": "Tenascin-C",
+       "locations": [
+        {
+         "offset": 683,
+         "length": 10
+        }
+       ]
+      },
+      {
+       "id": "61",
+       "infons": {
+        "identifier": "1",
+        "type": "Chromosome",
+        "normalized_id": null,
+        "biotype": "chromosome"
+       },
+       "text": "chromosome 1q25",
+       "locations": [
+        {
+         "offset": 738,
+         "length": 15
+        }
+       ]
+      },
+      {
+       "id": "62",
+       "infons": {
+        "type": "Disease",
+        "valid": false,
+        "normalized_id": null,
+        "biotype": "disease"
+       },
+       "text": "PF-EPN",
+       "locations": [
+        {
+         "offset": 794,
+         "length": 6
+        }
+       ]
+      },
+      {
+       "id": "63",
+       "infons": {
+        "identifier": "MESH:D005910",
+        "type": "Disease",
+        "valid": true,
+        "normalized": [
+         "D005910"
+        ],
+        "database": "ncbi_mesh",
+        "normalized_id": "D005910",
+        "biotype": "disease",
+        "name": "Glioma",
+        "accession": "@DISEASE_Glioma"
+       },
+       "text": "gliomas",
+       "locations": [
+        {
+         "offset": 835,
+         "length": 7
+        }
+       ]
+      },
+      {
+       "id": "64",
+       "infons": {
+        "identifier": "9606",
+        "type": "Species",
+        "valid": true,
+        "normalized": [
+         9606
+        ],
+        "database": "ncbi_taxonomy",
+        "normalized_id": 9606,
+        "biotype": "species",
+        "name": "9606",
+        "accession": null
+       },
+       "text": "patients",
+       "locations": [
+        {
+         "offset": 882,
+         "length": 8
+        }
+       ]
+      },
+      {
+       "id": "65",
+       "infons": {
+        "type": "Disease",
+        "valid": false,
+        "normalized_id": null,
+        "biotype": "disease"
+       },
+       "text": "PFA",
+       "locations": [
+        {
+         "offset": 892,
+         "length": 3
+        }
+       ]
+      },
+      {
+       "id": "66",
+       "infons": {
+        "identifier": "10873",
+        "type": "Gene",
+        "ncbi_homologene": "100773",
+        "valid": true,
+        "normalized": [
+         10873
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 10873,
+        "biotype": "gene",
+        "name": "ME3",
+        "accession": "@GENE_ME3"
+       },
+       "text": "me3",
+       "locations": [
+        {
+         "offset": 897,
+         "length": 3
+        }
+       ]
+      },
+      {
+       "id": "67",
+       "infons": {
+        "type": "Disease",
+        "valid": false,
+        "normalized_id": null,
+        "biotype": "disease"
+       },
+       "text": "PFA",
+       "locations": [
+        {
+         "offset": 975,
+         "length": 3
+        }
+       ]
+      },
+      {
+       "id": "68",
+       "infons": {
+        "identifier": "3371",
+        "type": "Gene",
+        "ncbi_homologene": "55636",
+        "valid": true,
+        "normalized": [
+         3371
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 3371,
+        "biotype": "gene",
+        "name": "TNC",
+        "accession": "@GENE_TNC"
+       },
+       "text": "Tenascin C",
+       "locations": [
+        {
+         "offset": 1014,
+         "length": 10
+        }
+       ]
+      },
+      {
+       "id": "69",
+       "infons": {
+        "type": "Disease",
+        "valid": false,
+        "normalized_id": null,
+        "biotype": "disease"
+       },
+       "text": "PFA",
+       "locations": [
+        {
+         "offset": 1057,
+         "length": 3
+        }
+       ]
+      },
+      {
+       "id": "70",
+       "infons": {
+        "identifier": "546",
+        "type": "Gene",
+        "ncbi_homologene": "416",
+        "valid": true,
+        "normalized": [
+         546
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 546,
+        "biotype": "gene",
+        "name": "ATRX",
+        "accession": "@GENE_ATRX"
+       },
+       "text": "ATRX",
+       "locations": [
+        {
+         "offset": 1095,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "71",
+       "infons": {
+        "identifier": "-",
+        "type": "Chemical",
+        "valid": false,
+        "normalized_id": null,
+        "biotype": "chemical"
+       },
+       "text": "PFA-EPN",
+       "locations": [
+        {
+         "offset": 1131,
+         "length": 7
+        }
+       ]
+      },
+      {
+       "id": "72",
+       "infons": {
+        "identifier": "MESH:D005910",
+        "type": "Disease",
+        "valid": true,
+        "normalized": [
+         "D005910"
+        ],
+        "database": "ncbi_mesh",
+        "normalized_id": "D005910",
+        "biotype": "disease",
+        "name": "Glioma",
+        "accession": "@DISEASE_Glioma"
+       },
+       "text": "gliomas",
+       "locations": [
+        {
+         "offset": 1163,
+         "length": 7
+        }
+       ]
+      },
+      {
+       "id": "73",
+       "infons": {
+        "identifier": "-",
+        "type": "Chemical",
+        "valid": false,
+        "normalized_id": null,
+        "biotype": "chemical"
+       },
+       "text": "PFA-EPN",
+       "locations": [
+        {
+         "offset": 1183,
+         "length": 7
+        }
+       ]
+      },
+      {
+       "id": "74",
+       "infons": {
+        "identifier": "100170841",
+        "type": "Gene",
+        "ncbi_homologene": "82351",
+        "valid": true,
+        "normalized": [
+         100170841
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 100170841,
+        "biotype": "gene",
+        "name": "EPOP",
+        "accession": "@GENE_EPOP"
+       },
+       "text": "C17orf96",
+       "locations": [
+        {
+         "offset": 1220,
+         "length": 8
+        }
+       ]
+      },
+      {
+       "id": "75",
+       "infons": {
+        "identifier": "10873",
+        "type": "Gene",
+        "ncbi_homologene": "100773",
+        "valid": true,
+        "normalized": [
+         10873
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 10873,
+        "biotype": "gene",
+        "name": "ME3",
+        "accession": "@GENE_ME3"
+       },
+       "text": "me3",
+       "locations": [
+        {
+         "offset": 1280,
+         "length": 3
+        }
+       ]
+      },
+      {
+       "id": "76",
+       "infons": {
+        "type": "Disease",
+        "valid": false,
+        "normalized_id": null,
+        "biotype": "disease"
+       },
+       "text": "PF-EPN",
+       "locations": [
+        {
+         "offset": 1325,
+         "length": 6
+        }
+       ]
+      },
+      {
+       "id": "77",
+       "infons": {
+        "type": "Disease",
+        "valid": false,
+        "normalized_id": null,
+        "biotype": "disease"
+       },
+       "text": "PFA",
+       "locations": [
+        {
+         "offset": 1393,
+         "length": 3
+        }
+       ]
+      },
+      {
+       "id": "78",
+       "infons": {
+        "type": "Disease",
+        "valid": false,
+        "normalized_id": null,
+        "biotype": "disease"
+       },
+       "text": "EPNs",
+       "locations": [
+        {
+         "offset": 1397,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "79",
+       "infons": {
+        "identifier": "MESH:D005910",
+        "type": "Disease",
+        "valid": true,
+        "normalized": [
+         "D005910"
+        ],
+        "database": "ncbi_mesh",
+        "normalized_id": "D005910",
+        "biotype": "disease",
+        "name": "Glioma",
+        "accession": "@DISEASE_Glioma"
+       },
+       "text": "midline gliomas",
+       "locations": [
+        {
+         "offset": 1439,
+         "length": 15
+        }
+       ]
+      },
+      {
+       "id": "80",
+       "infons": {
+        "type": "Disease",
+        "valid": false,
+        "normalized_id": null,
+        "biotype": "disease"
+       },
+       "text": "PFA",
+       "locations": [
+        {
+         "offset": 1468,
+         "length": 3
+        }
+       ]
+      },
+      {
+       "id": "81",
+       "infons": {
+        "identifier": "10873",
+        "type": "Gene",
+        "ncbi_homologene": "100773",
+        "valid": true,
+        "normalized": [
+         10873
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 10873,
+        "biotype": "gene",
+        "name": "ME3",
+        "accession": "@GENE_ME3"
+       },
+       "text": "me3",
+       "locations": [
+        {
+         "offset": 1552,
+         "length": 3
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "_id": "42239058|None",
+   "id": "42239058",
+   "infons": {},
+   "pmid": 42239058,
+   "pmcid": null,
+   "date": "2026-05-19T00:00:00Z",
+   "journal": "bioRxiv",
+   "passages": [
+    {
+     "infons": {
+      "type": "title"
+     },
+     "offset": 0,
+     "text": "Arginine methylation of BAF155 regulates interactions with RNA processing machinery.",
+     "annotations": [
+      {
+       "id": "1",
+       "infons": {
+        "identifier": "6599",
+        "type": "Gene",
+        "ncbi_homologene": "68296",
+        "valid": true,
+        "normalized": [
+         6599
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 6599,
+        "biotype": "gene",
+        "name": "SMARCC1",
+        "accession": "@GENE_SMARCC1"
+       },
+       "text": "BAF155",
+       "locations": [
+        {
+         "offset": 24,
+         "length": 6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "infons": {
+      "type": "abstract"
+     },
+     "offset": 85,
+     "text": "Post-translational modifications (PTMs) of chromatin remodelers are abundant but functionally understudied. Here we investigate the role of asymmetric dimethylation of arginine 1064 (BAF155me2a) on the SWI/SNF core subunit BAF155, a mark deposited by CARM1/PRMT4 that has been linked to tumor progression but whose molecular function remains unclear. Using immunoprecipitation-mass spectrometry with a dimethyl-specific antibody, we found that R1064me2 selectively enhances BAF155 interactions with RNA processing factors, including the anti-termination protein SCAF4, splicing factors, and the transcription factor RFX5. CUT&RUN profiling showed that BAF155me2a, SCAF4, and RFX5 co-occupy promoter regions, and reciprocal immunoprecipitations confirmed that the SCAF4-BAF155 interaction depends on R1064 methylation. To test the functional consequences of this modification, we generated cells expressing either wild-type BAF155 or a methylation-deficient BAF155-R1064K mutant. Loss of methylation did not alter chromatin accessibility, BAF155 genomic occupancy, or SCAF4 recruitment. However, nascent transcription measured by TT-seq revealed a coordinated reduction in 5' sense transcripts and upstream antisense transcripts (PROMPTs) at BAF155-bound promoters, with a quantitatively larger decrease in PROMPTs at SCAF4 co-bound sites. The effect was restricted to the promoter-proximal region and resolved toward the gene end, consistent with a defect in productive elongation downstream of RNA polymerase II recruitment. These data support a model in which BAF155 dimethylation provides a co-transcriptional interface coupling SWI/SNF to RNA processing machinery, and identify regulation of nascent transcription as a non-canonical function of SWI/SNF PTMs.",
+     "annotations": [
+      {
+       "id": "23",
+       "infons": {
+        "identifier": "tmVar:p|Allele|R|1064;VariantGroup:0;CorrespondingGene:57466;RS#:757555139;CorrespondingSpecies:9606",
+        "type": "Variant",
+        "valid": true,
+        "subtype": "ProteinMutation",
+        "database": "litvar",
+        "gene_ids": [
+         57466
+        ],
+        "gene_id": 57466,
+        "rsids": [
+         "rs757555139"
+        ],
+        "species_ids": [
+         9606
+        ],
+        "species_id": 9606,
+        "rsid": "rs757555139",
+        "normalized": [
+         "rs757555139##",
+         "#57466#"
+        ],
+        "normalized_id": "rs757555139##",
+        "biotype": "variant",
+        "name": "rs757555139",
+        "accession": "@VARIANT_rs757555139"
+       },
+       "text": "arginine 1064",
+       "locations": [
+        {
+         "offset": 253,
+         "length": 13
+        }
+       ]
+      },
+      {
+       "id": "24",
+       "infons": {
+        "identifier": "6599",
+        "type": "Gene",
+        "ncbi_homologene": "68296",
+        "valid": true,
+        "normalized": [
+         6599
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 6599,
+        "biotype": "gene",
+        "name": "SMARCC1",
+        "accession": "@GENE_SMARCC1"
+       },
+       "text": "BAF155",
+       "locations": [
+        {
+         "offset": 308,
+         "length": 6
+        }
+       ]
+      },
+      {
+       "id": "25",
+       "infons": {
+        "identifier": "10498",
+        "type": "Gene",
+        "ncbi_homologene": "10990",
+        "valid": true,
+        "normalized": [
+         10498
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 10498,
+        "biotype": "gene",
+        "name": "CARM1",
+        "accession": "@GENE_CARM1"
+       },
+       "text": "CARM1",
+       "locations": [
+        {
+         "offset": 336,
+         "length": 5
+        }
+       ]
+      },
+      {
+       "id": "26",
+       "infons": {
+        "identifier": "10498",
+        "type": "Gene",
+        "ncbi_homologene": "10990",
+        "valid": true,
+        "normalized": [
+         10498
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 10498,
+        "biotype": "gene",
+        "name": "CARM1",
+        "accession": "@GENE_CARM1"
+       },
+       "text": "PRMT4",
+       "locations": [
+        {
+         "offset": 342,
+         "length": 5
+        }
+       ]
+      },
+      {
+       "id": "27",
+       "infons": {
+        "identifier": "MESH:D009369",
+        "type": "Disease",
+        "valid": true,
+        "normalized": [
+         "D009369"
+        ],
+        "database": "ncbi_mesh",
+        "normalized_id": "D009369",
+        "biotype": "disease",
+        "name": "Neoplasms",
+        "accession": "@DISEASE_Neoplasms"
+       },
+       "text": "tumor",
+       "locations": [
+        {
+         "offset": 372,
+         "length": 5
+        }
+       ]
+      },
+      {
+       "id": "28",
+       "infons": {
+        "identifier": "6599",
+        "type": "Gene",
+        "ncbi_homologene": "68296",
+        "valid": true,
+        "normalized": [
+         6599
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 6599,
+        "biotype": "gene",
+        "name": "SMARCC1",
+        "accession": "@GENE_SMARCC1"
+       },
+       "text": "BAF155",
+       "locations": [
+        {
+         "offset": 559,
+         "length": 6
+        }
+       ]
+      },
+      {
+       "id": "29",
+       "infons": {
+        "identifier": "57466",
+        "type": "Gene",
+        "ncbi_homologene": "16227",
+        "valid": true,
+        "normalized": [
+         57466
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 57466,
+        "biotype": "gene",
+        "name": "SCAF4",
+        "accession": "@GENE_SCAF4"
+       },
+       "text": "SCAF4",
+       "locations": [
+        {
+         "offset": 647,
+         "length": 5
+        }
+       ]
+      },
+      {
+       "id": "30",
+       "infons": {
+        "identifier": "5993",
+        "type": "Gene",
+        "ncbi_homologene": "388",
+        "valid": true,
+        "normalized": [
+         5993
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 5993,
+        "biotype": "gene",
+        "name": "RFX5",
+        "accession": "@GENE_RFX5"
+       },
+       "text": "RFX5",
+       "locations": [
+        {
+         "offset": 701,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "31",
+       "infons": {
+        "identifier": "57466",
+        "type": "Gene",
+        "ncbi_homologene": "16227",
+        "valid": true,
+        "normalized": [
+         57466
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 57466,
+        "biotype": "gene",
+        "name": "SCAF4",
+        "accession": "@GENE_SCAF4"
+       },
+       "text": "SCAF4",
+       "locations": [
+        {
+         "offset": 749,
+         "length": 5
+        }
+       ]
+      },
+      {
+       "id": "32",
+       "infons": {
+        "identifier": "5993",
+        "type": "Gene",
+        "ncbi_homologene": "388",
+        "valid": true,
+        "normalized": [
+         5993
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 5993,
+        "biotype": "gene",
+        "name": "RFX5",
+        "accession": "@GENE_RFX5"
+       },
+       "text": "RFX5",
+       "locations": [
+        {
+         "offset": 760,
+         "length": 4
+        }
+       ]
+      },
+      {
+       "id": "33",
+       "infons": {
+        "identifier": "57466",
+        "type": "Gene",
+        "ncbi_homologene": "16227",
+        "valid": true,
+        "normalized": [
+         57466
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 57466,
+        "biotype": "gene",
+        "name": "SCAF4",
+        "accession": "@GENE_SCAF4"
+       },
+       "text": "SCAF4",
+       "locations": [
+        {
+         "offset": 848,
+         "length": 5
+        }
+       ]
+      },
+      {
+       "id": "34",
+       "infons": {
+        "identifier": "6599",
+        "type": "Gene",
+        "ncbi_homologene": "68296",
+        "valid": true,
+        "normalized": [
+         6599
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 6599,
+        "biotype": "gene",
+        "name": "SMARCC1",
+        "accession": "@GENE_SMARCC1"
+       },
+       "text": "BAF155",
+       "locations": [
+        {
+         "offset": 854,
+         "length": 6
+        }
+       ]
+      },
+      {
+       "id": "35",
+       "infons": {
+        "identifier": "tmVar:p|Allele|R|1064;VariantGroup:0;CorrespondingGene:57466;RS#:757555139;CorrespondingSpecies:9606",
+        "type": "Variant",
+        "valid": true,
+        "subtype": "ProteinMutation",
+        "database": "litvar",
+        "gene_ids": [
+         57466
+        ],
+        "gene_id": 57466,
+        "rsids": [
+         "rs757555139"
+        ],
+        "species_ids": [
+         9606
+        ],
+        "species_id": 9606,
+        "rsid": "rs757555139",
+        "normalized": [
+         "rs757555139##",
+         "#57466#"
+        ],
+        "normalized_id": "rs757555139##",
+        "biotype": "variant",
+        "name": "rs757555139",
+        "accession": "@VARIANT_rs757555139"
+       },
+       "text": "R1064",
+       "locations": [
+        {
+         "offset": 884,
+         "length": 5
+        }
+       ]
+      },
+      {
+       "id": "36",
+       "infons": {
+        "identifier": "6599",
+        "type": "Gene",
+        "ncbi_homologene": "68296",
+        "valid": true,
+        "normalized": [
+         6599
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 6599,
+        "biotype": "gene",
+        "name": "SMARCC1",
+        "accession": "@GENE_SMARCC1"
+       },
+       "text": "BAF155",
+       "locations": [
+        {
+         "offset": 1008,
+         "length": 6
+        }
+       ]
+      },
+      {
+       "id": "37",
+       "infons": {
+        "identifier": "6599",
+        "type": "Gene",
+        "ncbi_homologene": "68296",
+        "valid": true,
+        "normalized": [
+         6599
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 6599,
+        "biotype": "gene",
+        "name": "SMARCC1",
+        "accession": "@GENE_SMARCC1"
+       },
+       "text": "BAF155",
+       "locations": [
+        {
+         "offset": 1042,
+         "length": 6
+        }
+       ]
+      },
+      {
+       "id": "38",
+       "infons": {
+        "identifier": "tmVar:p|SUB|R|1064|K;HGVS:p.R1064K;VariantGroup:0;CorrespondingGene:57466;RS#:757555139;CorrespondingSpecies:9606",
+        "type": "Variant",
+        "valid": true,
+        "subtype": "ProteinMutation",
+        "database": "litvar",
+        "hgvs": "p.R1064K",
+        "gene_ids": [
+         57466
+        ],
+        "gene_id": 57466,
+        "rsids": [
+         "rs757555139"
+        ],
+        "species_ids": [
+         9606
+        ],
+        "species_id": 9606,
+        "rsid": "rs757555139",
+        "normalized": [
+         "rs757555139##",
+         "#57466#"
+        ],
+        "normalized_id": "rs757555139##",
+        "biotype": "variant",
+        "name": "p.R1064K",
+        "accession": "@VARIANT_p.R1064K_SCAF4_human"
+       },
+       "text": "R1064K",
+       "locations": [
+        {
+         "offset": 1049,
+         "length": 6
+        }
+       ]
+      },
+      {
+       "id": "39",
+       "infons": {
+        "identifier": "6599",
+        "type": "Gene",
+        "ncbi_homologene": "68296",
+        "valid": true,
+        "normalized": [
+         6599
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 6599,
+        "biotype": "gene",
+        "name": "SMARCC1",
+        "accession": "@GENE_SMARCC1"
+       },
+       "text": "BAF155",
+       "locations": [
+        {
+         "offset": 1123,
+         "length": 6
+        }
+       ]
+      },
+      {
+       "id": "40",
+       "infons": {
+        "identifier": "57466",
+        "type": "Gene",
+        "ncbi_homologene": "16227",
+        "valid": true,
+        "normalized": [
+         57466
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 57466,
+        "biotype": "gene",
+        "name": "SCAF4",
+        "accession": "@GENE_SCAF4"
+       },
+       "text": "SCAF4",
+       "locations": [
+        {
+         "offset": 1152,
+         "length": 5
+        }
+       ]
+      },
+      {
+       "id": "41",
+       "infons": {
+        "identifier": "6599",
+        "type": "Gene",
+        "ncbi_homologene": "68296",
+        "valid": true,
+        "normalized": [
+         6599
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 6599,
+        "biotype": "gene",
+        "name": "SMARCC1",
+        "accession": "@GENE_SMARCC1"
+       },
+       "text": "BAF155",
+       "locations": [
+        {
+         "offset": 1326,
+         "length": 6
+        }
+       ]
+      },
+      {
+       "id": "42",
+       "infons": {
+        "identifier": "57466",
+        "type": "Gene",
+        "ncbi_homologene": "16227",
+        "valid": true,
+        "normalized": [
+         57466
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 57466,
+        "biotype": "gene",
+        "name": "SCAF4",
+        "accession": "@GENE_SCAF4"
+       },
+       "text": "SCAF4",
+       "locations": [
+        {
+         "offset": 1402,
+         "length": 5
+        }
+       ]
+      },
+      {
+       "id": "43",
+       "infons": {
+        "identifier": "6599",
+        "type": "Gene",
+        "ncbi_homologene": "68296",
+        "valid": true,
+        "normalized": [
+         6599
+        ],
+        "database": "ncbi_gene",
+        "normalized_id": 6599,
+        "biotype": "gene",
+        "name": "SMARCC1",
+        "accession": "@GENE_SMARCC1"
+       },
+       "text": "BAF155",
+       "locations": [
+        {
+         "offset": 1647,
+         "length": 6
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

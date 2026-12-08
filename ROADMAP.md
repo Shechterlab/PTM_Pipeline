@@ -62,6 +62,9 @@ response table, the site table's PRMT loss column and its filter.
      al. 2018, Cell 173:720–734, [doi:10.1016/j.cell.2018.03.056](https://doi.org/10.1016/j.cell.2018.03.056)).
    *Started*: `inputs/curation/functional_experiments.tsv` with its README and checker (`scripts/49`), six rows from
    these three papers.
+   *Literature watch*: `scripts/74_literature_watch.py` lists candidate papers for the table from PubMed and PubTator3,
+   tiered by whether a mutation hits a release site (`inputs/curation/literature_candidates_methylarginine.tsv`, and
+   `literature_candidates_methyllysine.tsv` for a curated methyllysine table later), weekly by a GitHub Actions workflow.
 
 ### Annotation sources
 

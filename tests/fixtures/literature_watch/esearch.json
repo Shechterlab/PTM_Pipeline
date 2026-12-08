@@ -1,0 +1,20 @@
+{
+ "header": {
+  "type": "esearch",
+  "version": "0.3"
+ },
+ "esearchresult": {
+  "count": "3",
+  "retmax": "3",
+  "retstart": "0",
+  "querykey": "1",
+  "webenv": "MCID_6b1827611928cb079300d1f2",
+  "idlist": [
+   "42239058",
+   "41730877",
+   "33130928"
+  ],
+  "translationset": [],
+  "querytranslation": "41730877[UID] OR 42239058[UID] OR 33130928[UID]"
+ }
+}

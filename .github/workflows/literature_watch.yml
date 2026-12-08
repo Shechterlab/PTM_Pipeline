@@ -1,0 +1,67 @@
+# The weekly literature watch (scripts/74_literature_watch.py, inputs/curation/README.md). It commits the candidates and
+# seen files to the branch literature-watch, created from the default branch when missing, and never to the default
+# branch. GitHub runs scheduled workflows from the default branch only.
+name: Literature watch
+
+on:
+  schedule:
+    - cron: '37 20 * * 0'  # Sundays 20:37 UTC: 12:37 PST, 13:37 PDT
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: 'Search all publication dates instead of the last 8 days'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: literature-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Switch to the literature-watch branch
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git ls-remote --exit-code --heads origin literature-watch > /dev/null; then
+            git fetch origin literature-watch
+            git checkout -B literature-watch origin/literature-watch
+            git merge --no-edit "origin/$DEFAULT_BRANCH"
+          else
+            git checkout -B literature-watch "origin/$DEFAULT_BRANCH"
+          fi
+
+      - name: Search PubMed and PubTator3
+        env:
+          NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
+          NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
+          BACKFILL: ${{ inputs.backfill }}
+        run: |
+          if [ "$BACKFILL" = "true" ]; then mode='--backfill'; else mode='--days 8'; fi
+          python3 scripts/74_literature_watch.py $mode --summary "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit the candidates to literature-watch
+        run: |
+          git add inputs/curation/literature_candidates_*.tsv inputs/curation/literature_seen_*.tsv
+          if git diff --cached --quiet; then
+            echo 'No new papers.'
+            exit 0
+          fi
+          git commit -m "Literature watch, $(date -u +%Y-%m-%d)"
+          git push origin HEAD:refs/heads/literature-watch

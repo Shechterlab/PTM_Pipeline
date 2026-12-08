@@ -1,0 +1,108 @@
+{
+ "header": {
+  "type": "esummary",
+  "version": "0.3"
+ },
+ "result": {
+  "uids": [
+   "41730877",
+   "42239058",
+   "33130928"
+  ],
+  "41730877": {
+   "uid": "41730877",
+   "pubdate": "2026 Feb 23",
+   "source": "Nat Commun",
+   "title": "PRMT5 in mitochondria regulates mtDNA stability through TFAM arginine methylation.",
+   "fulljournalname": "Nature communications",
+   "sortpubdate": "2026/02/23 00:00",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "41730877"
+    },
+    {
+     "idtype": "pmc",
+     "idtypen": 8,
+     "value": "PMC13040009"
+    },
+    {
+     "idtype": "pmcid",
+     "idtypen": 5,
+     "value": "pmc-id: PMC13040009;"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1038/s41467-026-69676-7"
+    },
+    {
+     "idtype": "pii",
+     "idtypen": 4,
+     "value": "10.1038/s41467-026-69676-7"
+    }
+   ]
+  },
+  "42239058": {
+   "uid": "42239058",
+   "pubdate": "2026 May 19",
+   "source": "bioRxiv",
+   "title": "Arginine methylation of BAF155 regulates interactions with RNA processing machinery.",
+   "fulljournalname": "bioRxiv : the preprint server for biology",
+   "sortpubdate": "2026/05/19 00:00",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "42239058"
+    },
+    {
+     "idtype": "pmc",
+     "idtypen": 8,
+     "value": "PMC13228215"
+    },
+    {
+     "idtype": "pmcid",
+     "idtypen": 5,
+     "value": "pmc-id: PMC13228215;"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.64898/2026.05.18.726059"
+    },
+    {
+     "idtype": "pii",
+     "idtypen": 4,
+     "value": "2026.05.18.726059"
+    }
+   ]
+  },
+  "33130928": {
+   "uid": "33130928",
+   "pubdate": "2021 Jan",
+   "source": "Brain Tumor Pathol",
+   "title": "EZH2 inhibitory protein (EZHIP/Cxorf67) expression correlates strongly with H3K27me3 loss in posterior fossa ependymomas and is mutually exclusive with H3K27M mutations.",
+   "fulljournalname": "Brain tumor pathology",
+   "sortpubdate": "2021/01/01 00:00",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "33130928"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1007/s10014-020-00385-9"
+    },
+    {
+     "idtype": "pii",
+     "idtypen": 4,
+     "value": "10.1007/s10014-020-00385-9"
+    }
+   ]
+  }
+ }
+}
