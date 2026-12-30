@@ -1,5 +1,5 @@
-62ddf05b0cb57d939e25e47041e682bf  CHANGES.md
-b48c856dbc37a276a30260b878ff542b  README.md
+96162fccb352a0c9e4c62b778cd0d364  CHANGES.md
+e620aefda2aa73e2b08e80490f62d973  README.md
 ed0e5dfb387932d2347850201c51fade  STUDIES.md
 8a41c05ee839615dcb9d355ceab8211d  analyses/README.md
 61c1f5efc826b84542ae11b9cd0f8e95  analyses/clustering/arg_methyl_multiscale_density_significant_regions.tsv
@@ -71,7 +71,7 @@ fb9f5aeaddc1520e1c260c127b05b5ab  human_methylarginine_crosscheck_v1.8.0.tsv
 2b4cacbbedf48862d8c2816b9157c8fe  human_phosphorylation_sites_v1.8.0.tsv
 e01697c623934b97357e04a654fa07bd  human_sumoylation_sites_v1.8.0.tsv
 6e6491617eb7ff03429eee4a6a42cc2a  human_ubiquitination_sites_v1.8.0.tsv
-f7b83cf6e54781d5d53a27133d4b71fe  release.json
+e141e283c8444868ac11b552a9ed5432  release.json
 bdeb58f4dbbc713a3059930c363b074a  statistics_v1.8.0.tsv
 c62a97c257bd354b8f4a336d9d9e65e9  statistics_with_lower_confidence_v1.8.0.tsv
 2132e4b6c309d92628360cddbccad3a9  studies_v1.8.0.tsv
@@ -79,11 +79,11 @@ c62a97c257bd354b8f4a336d9d9e65e9  statistics_with_lower_confidence_v1.8.0.tsv
 78f34a90f671ebdf75e8e1c19862d403  supporting/arginine_nucleic_acid_distances_v1.8.0.tsv
 03537973ea1bbde64735a38c84bd7405  supporting/cancer_change_protein_background_v1.8.0.tsv.gz
 1421435d03bec729120fd941f11390d0  supporting/carm1_ko_v1.8.0.tsv
-f2eae7b7f8f2e1b70f0e3f2d9230138e  supporting/clinvar_changes_K_v1.8.0.tsv.gz
-f2e7dff5ca11be958623bff628910067  supporting/clinvar_changes_R_v1.8.0.tsv.gz
-1f8c21419b828103b7071338a4f49335  supporting/clinvar_changes_S_v1.8.0.tsv.gz
-e86a59369107cb14ff0e9a98adc91d49  supporting/clinvar_changes_T_v1.8.0.tsv.gz
-328ed83fd8303947d66b2f5961d81648  supporting/clinvar_changes_Y_v1.8.0.tsv.gz
+635cc57d0398b4ef9539b08fe599d84a  supporting/clinvar_changes_K_v1.8.0.tsv.gz
+7299574bdef70d6fde619a351ff335b3  supporting/clinvar_changes_R_v1.8.0.tsv.gz
+0c5b68523e0415b30b3ea1ba95f72719  supporting/clinvar_changes_S_v1.8.0.tsv.gz
+6de2b8dcb5cc055106de3ff0602a47be  supporting/clinvar_changes_T_v1.8.0.tsv.gz
+a985d691088148e8f461186b40393117  supporting/clinvar_changes_Y_v1.8.0.tsv.gz
 81929ddfc93711ff5b968b36d01d4d52  supporting/clinvar_protein_background_v1.8.0.tsv.gz
 e7b088eed51884aa6cd45e277763bcab  supporting/complexes_v1.8.0.tsv
 a5c0a4fba53cef8c778455562f76ac6f  supporting/condensates_v1.8.0.tsv

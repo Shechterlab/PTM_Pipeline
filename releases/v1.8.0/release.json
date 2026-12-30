@@ -5,35 +5,35 @@
         "disease_families"
       ],
       "from_md5": "0b8fe5e9bfe14e8e65e2b8a353c4fc4d",
-      "md5": "f2eae7b7f8f2e1b70f0e3f2d9230138e"
+      "md5": "635cc57d0398b4ef9539b08fe599d84a"
     },
     "supporting/clinvar_changes_R_v1.8.0.tsv.gz": {
       "appended_columns": [
         "disease_families"
       ],
       "from_md5": "409e4b112fcfbaa191d145f5d2f94e27",
-      "md5": "f2e7dff5ca11be958623bff628910067"
+      "md5": "7299574bdef70d6fde619a351ff335b3"
     },
     "supporting/clinvar_changes_S_v1.8.0.tsv.gz": {
       "appended_columns": [
         "disease_families"
       ],
       "from_md5": "daa9bc71bd8c36ac7f5e517cd83818f9",
-      "md5": "1f8c21419b828103b7071338a4f49335"
+      "md5": "0c5b68523e0415b30b3ea1ba95f72719"
     },
     "supporting/clinvar_changes_T_v1.8.0.tsv.gz": {
       "appended_columns": [
         "disease_families"
       ],
       "from_md5": "c46852217ee78e378a63205b17d818e5",
-      "md5": "e86a59369107cb14ff0e9a98adc91d49"
+      "md5": "6de2b8dcb5cc055106de3ff0602a47be"
     },
     "supporting/clinvar_changes_Y_v1.8.0.tsv.gz": {
       "appended_columns": [
         "disease_families"
       ],
       "from_md5": "74362c70c0590e00084ac0b582a00380",
-      "md5": "328ed83fd8303947d66b2f5961d81648"
+      "md5": "a985d691088148e8f461186b40393117"
     },
     "supporting/site_set_propensity_v1.8.0.tsv": {
       "appended_columns": [
@@ -1119,7 +1119,7 @@
       },
       "R": {
         "pathogenic_rows": 20501,
-        "pathogenic_rows_with_family": 15283,
+        "pathogenic_rows_with_family": 15282,
         "pathogenic_rows_with_named_condition": 18240,
         "rows": 335933
       },
@@ -5706,7 +5706,7 @@
       }
     ]
   },
-  "release_code_commit": "461054cb44aa22e6902d351564f039d6015eaf4c",
+  "release_code_commit": "893ad09cfd63584e0e71418a4355d284443d1a17",
   "release_date": "2026-11-23",
   "repository": "https://github.com/Shechterlab/PTM_Pipeline",
   "site_annotations": {
