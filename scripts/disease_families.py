@@ -133,12 +133,14 @@ ALL_FAMILIES = AUDITED_FAMILIES + ADDITIONAL_FAMILIES
 CLINVAR_RULES = [
     ("Cancer / neoplasia", r"lynch|li-fraumeni|cowden|von hippel|polyposis|pheochromocytoma|paraganglioma|retinoblastoma"
                            r"|gorlin|basal cell nev|multiple endocrine neoplasia|hamartoma|peutz-jeghers|tumou?r predisposition"
-                           r"|cancer-predisposing|bap1|dicer1|wilms|neuroblastoma|hereditary diffuse gastric"),
+                           r"|cancer-predisposing|\bbap1|dicer1|wilms|neuroblastoma|hereditary diffuse gastric"
+                           r"|(?:renal|kidney|adrenal).*(?:cancer|carcinoma|neoplasm|adenoma)"
+                           r"|(?:cancer|carcinoma|neoplasm).*(?:renal|kidney|adrenal)"),
     ("Myopathy / muscle / cardiomyopathy", r"malignant hyperthermia|king denborough|central core"),
     ("Epilepsy and seizures", r"epilep|seizure|\bdee\b|dravet|infantile spasms"),
-    ("Eye and ear", r"retin(?!oblastoma)|macular|amaurosis|cone-rod|rod-cone|cone dystrophy|usher|achromatopsia|stargardt"
+    ("Eye and ear", r"(?<![cy])retin(?!oblastoma)|macular|amaurosis|cone-rod|rod-cone|cone dystrophy|usher|achromatopsia|stargardt"
                     r"|choroideremia|glaucoma|optic atrophy|keratoconus|corneal|night blindness|leber|deaf|hearing|pendred"),
-    ("Kidney, urinary and reproductive", r"nephronophthisis|alport|nephrotic|polycystic kidney|cystinosis|renal|kidney|vas deferens"
+    ("Kidney, urinary and reproductive", r"nephronophthisis|alport|nephrotic|polycystic kidney|cystinosis|(?<!ad)renal|kidney|vas deferens"
                                          r"|androgen resistance|androgen insensitivity|hypogonad|nephrogenic|insipidus"),
     ("Respiratory", r"ciliary dyskinesia|cystic fibrosis|cftr|bronchiectasis|surfactant|interstitial lung|alpha-1-antitrypsin"),
     ("Cardiovascular", r"long qt|brugada|short qt|catecholaminergic|arrhythmogenic right ventricular|aortic|marfan|loeys-dietz"
